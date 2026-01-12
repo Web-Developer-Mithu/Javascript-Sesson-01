@@ -1,0 +1,7 @@
+Data Type:
+    1. String ( Any Kind Of Text, Normal words, Sentence) => "Mr. Karim"
+    2. integer ( Number, As like: 5,10,200, 500 etc) 
+    3. float (As like integer But Its contain  number after ., it is small memory : 15.00, 25.67, 100.367 etc)
+    4. double (As like float and Its contain  number after ., its cotains huge memory : 15.685, 25.670782, 100.66827 etc)
+    5. boolean (true/false etc)
+    Here double and float same same but double is precious for use.
